@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Code Explainer & Bug Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🧠 Code Explainer & Bug Finder</h1>
+
+    <label>Choose Language</label>
+    <select id="language">
+        <option>Java</option>
+        <option>SQL</option>
+        <option>HTML</option>
+        <option>JavaScript</option>
+    </select>
+
+    <label>Paste Your Code</label>
+    <textarea id="code" placeholder="Paste your code here..."></textarea>
+
+    <button onclick="analyzeCode()">Analyze Code</button>
+
+    <h2>🔍 Analysis Result</h2>
+    <pre id="result">Waiting for analysis...</pre>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
